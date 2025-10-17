@@ -1,0 +1,43 @@
+.registration-page{
+background-color: rgb(199, 237, 205);
+}
+.registration-page h1{
+    color: black; border-style:double; border-color: black; background-color: rgb(220, 245, 222); margin-top: 0%;
+}
+.registration-page p{
+    color:rgb(14, 55, 7)
+}
+.registration-page form{
+    width: 200px;
+    padding: 10px;
+    box-shadow:0 3px 10px;
+}
+.registration-page input{
+    margin-bottom: 6px;
+}
+#register{
+    background-color: green;
+}
+.login-page{
+    background-color: rgb(173, 216, 230);
+}
+
+.login-page h1{
+    background-color: white; border-style: dotted;
+}
+.login-page p{
+    color:rgb(25, 25, 85); background-color: white; display: inline;
+}
+.login-page form{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 200px;
+    padding: 10px;
+    box-shadow:0 3px 10px;
+}
+.login-page input{
+    margin-top: 6px;
+}
+#login{
+    background-color: blue;
+}

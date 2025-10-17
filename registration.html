@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>registration</title>
+        <link rel="stylesheet" href="CSS/style.css">
+    </head>
+    <body class="registration-page">
+            <h1>Welcome!</h1>
+            <p>Please register on our website to create your account. Fill out the form below with your information to get started.</p>
+        <form>
+            <label for="full_name">Full name</label><br>
+            <input type="text" id="full_name" name="full_name" placeholder="Emma Wilson" required><br>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="emmawilson@example.com" required><br>
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" minlength="8" placeholder="asdfg2345" required><br>
+            <label for="confirm_password">Confirm password</label><br>
+            <input type="password" id="confirm_password" name="Confirm password" placeholder="asdfg2345" minlength="8" required><br>
+            <label for="age">Age</label><br>
+            <input type="number" id="age" name="Age" required><br>
+            <input type="submit" id="register" value="Register">
+            <section>
+                <p>Do you have an account?<a href="login.html" target="_blank" > Log in here</a></p>
+            </section> 
+        </form>
+    </body>
+</html>
